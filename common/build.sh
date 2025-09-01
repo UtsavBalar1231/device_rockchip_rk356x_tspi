@@ -1276,7 +1276,8 @@ for option in ${OPTIONS}; do
 		loader) build_loader ;;
 		kernel) build_kernel ;;
 		modules) build_modules ;;
-		rootfs|buildroot|debian|yocto) build_rootfs $option ;;
+		rootfs) build_rootfs ${RK_ROOTFS_SYSTEM:-buildroot} ;;
+		buildroot|debian|yocto) build_rootfs $option ;;
 		pcba) build_pcba ;;
 		ramboot) build_ramboot ;;
 		recovery) build_recovery ;;
